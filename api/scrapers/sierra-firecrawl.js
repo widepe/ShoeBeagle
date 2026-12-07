@@ -190,7 +190,7 @@ async function fetchHtml(url) {
     throw new Error("Missing FIRECRAWL_API_KEY");
   }
 
-  const resp = await fetch("https://api.firecrawl.dev/v1/scrape", {
+  const resp = await fetch("https://api.firecrawl.dev/v2/scrape", {
     method: "POST",
     headers: {
       "Content-Type": "application/json",

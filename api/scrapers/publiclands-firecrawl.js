@@ -31,7 +31,7 @@ const SCHEMA_VERSION = 1;
 const VIA = "firecrawl-rest-html";
 const BASE_URL = "https://www.publiclands.com";
 const OUTPUT_BLOB = "publiclands-sale.json";
-const FIRECRAWL_ENDPOINT = "https://api.firecrawl.dev/v1/scrape";
+const FIRECRAWL_ENDPOINT = "https://api.firecrawl.dev/v2/scrape";
 
 const SOURCE_URLS = [
   "https://www.publiclands.com/f/womens-footwear-sale?filterFacets=4285%253ARunning%253B5382%253AAthletic%2520%2526%2520Sneakers%253BfacetStore%253ASHIP",

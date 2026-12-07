@@ -34,7 +34,7 @@ const BASE_URLS = [
   "https://www.finishline.com/plp/all-sale/gender=women+category=shoes+activity=running",
 ];
 
-const FIRECRAWL_ENDPOINT = "https://api.firecrawl.dev/v1/scrape";
+const FIRECRAWL_ENDPOINT = "https://api.firecrawl.dev/v2/scrape";
 
 // ---------- helpers ----------
 function nowIso() {
