@@ -301,7 +301,7 @@ function canonicalizeListingUrl(url) {
 }
 
 async function fetchFirecrawlHtml(url) {
-  const resp = await fetch("https://api.firecrawl.dev/v1/scrape", {
+  const resp = await fetch("https://api.firecrawl.dev/v2/scrape", {
     method: "POST",
     headers: {
       "Content-Type": "application/json",

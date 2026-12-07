@@ -168,7 +168,7 @@ async function fetchHtmlViaFirecrawl(url, runId) {
   let json;
 
   try {
-    res = await fetch("https://api.firecrawl.dev/v1/scrape", {
+    res = await fetch("https://api.firecrawl.dev/v2/scrape", {
       method: "POST",
       headers: {
         "Content-Type": "application/json",

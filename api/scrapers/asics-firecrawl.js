@@ -3,7 +3,7 @@
 // Safer approach: scrape combined clearance listing pages and follow Load More pagination
 // Avoids heavy sitemap/product-page crawling to reduce bot pressure
 
-const FirecrawlApp = require("@mendable/firecrawl-js").default;
+const Firecrawl = require("@mendable/firecrawl-js").default;
 const cheerio = require("cheerio");
 const { put } = require("@vercel/blob");
 
@@ -330,7 +330,7 @@ function deduplicateDeals(deals) {
 async function scrapeListingPage(app, url) {
   console.log(`[ASICS] Scraping listing page: ${url}`);
 
-  const result = await app.scrapeUrl(url, {
+  const result = await app.scrape(url, {
     formats: ["html"],
     waitFor: FIRECRAWL_WAIT_MS,
     timeout: FIRECRAWL_TIMEOUT_MS,
@@ -348,7 +348,7 @@ async function scrapeListingPage(app, url) {
 // ─────────────────────────────────────────────
 
 async function scrapeAllAsicsSales() {
-  const app = new FirecrawlApp({ apiKey: process.env.FIRECRAWL_API_KEY });
+  const app = new Firecrawl({ apiKey: process.env.FIRECRAWL_API_KEY });
   const start = Date.now();
 
   let currentUrl = normalizeUrl(START_URL);
