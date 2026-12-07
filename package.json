@@ -6,7 +6,7 @@
     "node": "24.x"
   },
   "dependencies": {
-    "@mendable/firecrawl-js": "^1.0.0",
+    "@mendable/firecrawl-js": "4.58.0",
     "@perplexity-ai/perplexity_ai": "^0.26.5",
     "@sendgrid/mail": "^8.1.0",
     "@vercel/blob": "^0.27.0",
